@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playto Payout Engine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: "#0f172a",
+                        paper: "#f8fafc",
+                        coral: "#ea580c",
+                        sea: "#0f766e",
+                    },
+                    boxShadow: {
+                        glow: "0 20px 60px rgba(15, 23, 42, 0.15)",
+                    },
+                },
+            },
+        };
+    </script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(14,116,144,0.18),_transparent_45%),linear-gradient(135deg,#fff7ed,#ecfeff_55%,#f8fafc)] text-ink">
+    <div id="root"></div>
+    <script type="text/babel" src="/static/js/app.js"></script>
+</body>
+</html>
